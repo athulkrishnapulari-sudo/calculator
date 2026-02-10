@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+    <div id="calculator">
+        <div id="container">
+            <div class="top_container">
+                <div class="left">
+                    <p>[SYSTEM_CONNECTED]</p>
+                </div>
+                <div class="right">
+                    VOLTAGE: 240V | MEM_LOAD: 12%
+                </div>
+                <div class="end">X</div>
+            </div>
+            <div class="main_container">
+                <input type="text" id="display">
+                <div class="btns_main">
+                    <div class="btns_left">
+                        <button class="btn" onclick="btn(7)">7</button>
+                        <button class="btn" onclick="btn(8)">8</button>
+                        <button class="btn"  onclick="btn(9)">9</button>
+                        <button class="btn sp"  onclick="btn('/')">/</button>
+                        <button class="btn"  onclick="btn(4)">4</button>
+                        <button class="btn"  onclick="btn(5)">5</button>
+                        <button class="btn"  onclick="btn(6)">6</button>
+                        <button class="btn sp"  onclick="btn('*')">x</button>
+                        <button class="btn"  onclick="btn(1)">1</button>
+                        <button class="btn"  onclick="btn(2)">2</button>
+                        <button class="btn"  onclick="btn(3)">3</button>
+                        <button class="btn sp"  onclick="btn('-')">-</button>
+                        <button class="btn"  onclick="btn('00')">00</button>
+                        <button class="btn"  onclick="btn(0)">0</button>
+                        <button class="btn"  onclick="btn('.')">.</button>
+                        <button class="btn sp"  onclick="btn('+')">+</button>
+                    </div>
+                    <div class="btns_right">
+                        <button id="clear">CLEAR</button>
+                        <button id="equal" onclick="equal()">EQUALIZE</button>
+                        <div style="width:65%;display: flex;gap:1rem;">
+                            <button class="other">-/-</button>
+                            <button id="glitch">GLITCH</button>
+                        </div>
+                        
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </div>
+</body>
+</html>
